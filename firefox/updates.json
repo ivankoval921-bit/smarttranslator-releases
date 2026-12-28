@@ -3,6 +3,11 @@
                    "smarttranslator@local":  {
                                                  "updates":  [
                                                                  {
+                                                                     "version":  "1.8.53",
+                                                                     "update_link":  "https://raw.githubusercontent.com/ivankoval921-bit/smarttranslator-releases/main/firefox/SmartTranslator-1.8.53.xpi",
+                                                                     "update_hash":  "sha256:b5d064b28e7cd677dc0dd809902e22676a31cb496cc1f9cc68672d17a99777f3"
+                                                                 },
+                                                                 {
                                                                      "version":  "1.8.52",
                                                                      "update_link":  "https://raw.githubusercontent.com/ivankoval921-bit/smarttranslator-releases/main/firefox/SmartTranslator-1.8.52.xpi",
                                                                      "update_hash":  "sha256:03cbaf93f3a055925105e09e3f86485ec1e80e067b7391d58507ef26e816c34d"
@@ -46,11 +51,6 @@
                                                                      "version":  "1.8.24",
                                                                      "update_link":  "https://raw.githubusercontent.com/ivankoval921-bit/smarttranslator-releases/main/firefox/SmartTranslator-1.8.24.xpi",
                                                                      "update_hash":  "sha256:3e4df326749563f215b6bae9a97e23b8063db52f4cb7f38e7845c11ab063eddb"
-                                                                 },
-                                                                 {
-                                                                     "version":  "1.8.23",
-                                                                     "update_link":  "https://raw.githubusercontent.com/ivankoval921-bit/smarttranslator-releases/main/firefox/SmartTranslator-1.8.23.xpi",
-                                                                     "update_hash":  "sha256:9bc43f16c323ef2b53433eef3fcc729cc073804ded4ba4dbcfa6d5b1919071b0"
                                                                  }
                                                              ]
                                              }
